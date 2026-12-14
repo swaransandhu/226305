@@ -6,7 +6,7 @@ Die Edgelist besteht aus den Szenen bzw. Dialogen zwischen Akteuren in den gleic
 
 **from**:  ID des Knotens bzw. der Figur.  
 **to**: ID des Knotens bzw. der Figur.  
-**weight**: Anzahl der Szenen, in denen beide Figuren gemeinsam vorkommen.   
+**interactions**: Anzahl der Szenen, in denen beide Figuren gemeinsam vorkommen.   
 
 ### Nodelist
 Die Nodelist beschreibt die Eigenschaften der jeweiligen Figuren aus dem Film.
