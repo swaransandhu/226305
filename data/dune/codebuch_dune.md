@@ -1,5 +1,5 @@
 ## Codebuch
-Der Datensatz basiert auf dem Film Dune (Teil 1) von 2021. 
+Der Datensatz basiert auf dem Film Dune (Teil 1) von 2021. Die Daten basieren auf moviegalaxies, dune fandom und imdb.
 
 ### Edgelist
 Die Edgelist besteht aus den Szenen bzw. Dialogen zwischen Akteuren in den gleichen Szenen. Eine Szene ist als Abschnitt im Drehbuch bzw. Film interpretiert.
@@ -9,7 +9,7 @@ Die Edgelist besteht aus den Szenen bzw. Dialogen zwischen Akteuren in den gleic
 **weight**: Anzahl der Szenen, in denen beide Figuren gemeinsam vorkommen.   
 
 ### Nodelist
-Die Nodelist beschreibt die Eigenschaften der jeweiligen Figuren
+Die Nodelist beschreibt die Eigenschaften der jeweiligen Figuren aus dem Film.
 
 **id**: ID zur Identifikation mit der Edgelist.  
 **name**: voller Name, z.B. als label für die Visualisierung.  
