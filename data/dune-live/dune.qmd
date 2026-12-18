@@ -1,0 +1,106 @@
+---
+title: "Dune Network"
+format: live-html
+engine: knitr
+resources:
+  - edges.csv
+  - nodes.csv
+  - dune_poster.jpg
+webr:
+  packages:
+    - igraph
+    - tidygraph
+    - dplyr
+---
+
+## Das Dune-Netzwerk erkunden
+
+:::: {.columns}
+
+::: {.column width="30%"}
+![Dune (2021)](dune_poster.jpg){width="100%" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"}
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="65%"}
+Führen Sie zuerst den **Start-Block** unten aus (**Run Code**), um die Pakete und das Dune-Netzwerk `d` zu laden.
+
+Solange alles lädt, können Sie das Codebuch aufklappen und sich mit den Variablen des Films *Dune* (Teil 1, 2021) vertraut machen.
+
+::: {.callout-note collapse="true" title="📋 Codebuch: Variablen im Datensatz"}
+
+### Nodelist (Knoten-Attribute)
+* **`id`**: Eindeutige ID der Figur (verknüpft Nodelist und Edgelist)
+* **`name`**: Voller Name der Figur (z. B. als Label für Visualisierungen)
+* **`scenes`**: Summe der Szenen, in denen der Charakter vorkommt
+* **`origin`**: Herkunft / Adelsgeschlecht (z. B. `"House Atreides"`, `"House Harkonnen"`, `"Fremen"`, `"Bene Gesserit"`, `"Imperium"`)
+* **`sex`**: Geschlecht der Figur (sofern im Film ersichtlich)
+
+### Edgelist (Kanten-Attribute)
+* **`from`**: ID der ersten Figur
+* **`to`**: ID der zweiten Figur
+* **`interactions`**: Anzahl der gemeinsamen Szenen bzw. Dialoge beider Figuren
+
+:::
+:::
+
+::::
+
+```{webr}
+#| label: startblock
+library(igraph)
+library(tidygraph)
+library(dplyr)
+
+# Liest die lokal eingebetteten Dateien direkt im Browser ein
+el <- read.csv("edges.csv", header = TRUE, as.is = TRUE, sep = ",")
+nl <- read.csv("nodes.csv", header = TRUE, as.is = TRUE, sep = ",")
+
+# Erstellt das Netzwerkobjekt "d"
+d <- tbl_graph(nodes = nl, edges = el, directed = FALSE, node_key = "id")
+
+# Zeigt das Netzwerk an
+d
+```
+
+## Analysen & Visualisierung
+
+Sobald das Netzwerk `d` oben geladen wurde, können Sie die folgenden Blöcke beliebig anpassen und mit **Run Code** ausführen.
+
+### 1. Netzwerkstruktur & Kennzahlen
+
+```{webr}
+#| label: deskriptive-analyse
+
+# Beispiel Anzahl der Knoten
+gorder(d)
+
+# Fügen Sie hier Ihren eigenen Code hinzu:
+
+
+```
+
+### 2. Visualisierung ausprobieren
+```{webr}
+#| label: visualisierung
+plot(d,
+  asp = 0,
+  vertex.size = degree(d),
+  edge.width = E(d)$interactions,
+  layout = layout_nicely,
+  main = "Dune Akteure im Film"
+)
+```
+
+### 3. Eigene Analyse: Zentralitätsmaße
+```{webr}
+#| label: eigene-analyse
+# Hier eigenen R-Code eingeben (z. B. Teilnetzwerke filtern oder Zentralitäten berechnen)
+
+
+# Zentralitätsmaße 
+
+
+```

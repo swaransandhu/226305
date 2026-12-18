@@ -1,0 +1,30 @@
+id,name,group,scenes,origin,sex
+pa,Paul Atreides,1,59,House Atreides,male
+lj,Lady Jessica,1,37,House Atreides / Bene Gesserit,female
+dl,Duke Leto Atreides,2,16,House Atreides,male
+gh,Gurney Halleck,2,13,House Atreides,male
+st,Stilgar,1,13,Fremen,male
+vh,Baron Vladimir Harkonnen,4,12,House Harkonnen,male
+si,Emperor Shaddam IV,3,12,Imperium (House Corrino),male
+gm,Reverend Mother Gaius Helen Mohiam,3,12,Bene Gesserit,female
+lk,Dr. Liet-Kynes,2,10,Imperium (Planetologist),female
+th,Thufir Hawat,2,7,House Atreides,male
+ch,Chani,1,6,Fremen,female
+na,Spacing Guild Navigator,3,6,Spacing Guild,unknown
+aa,Alia Atreides,3,4,House Atreides,female
+fr,Feyd-Rautha Harkonnen,4,4,House Harkonnen,male
+ha,Harah,3,4,Fremen,female
+pv,Piter De Vries,4,4,House Harkonnen,male
+gr,Glossu 'Beast' Rabban,4,4,House Harkonnen,male
+ra,Reverend Mother Ramallo,1,4,Fremen (Bene Gesserit),female
+wy,Dr. Wellington Yueh,2,4,House Atreides (Suk Doctor),male
+di,Duncan Idaho,1,3,House Atreides,male
+af,A Fremen (unidentified),1,2,Fremen,unknown
+mo,Monk (unidentified),1,2,Fremen,unknown
+sm,Shadout Mapes,1,2,Fremen,female
+do,"Doctor (unidentified, Harkonnen)",4,1,House Harkonnen,unknown
+fi,Filmbook (voice-over),2,1,House Atreides,unknown
+ko,Korba,1,1,Fremen,unknown
+ma,Mapes,1,1,Fremen,unknown
+in,Iakin Nefud,4,1,House Harkonnen,male
+or,Orato,1,1,Fremen,unknown

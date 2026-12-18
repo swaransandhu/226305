@@ -1,0 +1,89 @@
+source,target,weight,source_name,target_name
+lj,pa,16,Lady Jessica,Paul Atreides
+pa,st,9,Paul Atreides,Stilgar
+gh,lk,8,Gurney Halleck,Dr. Liet-Kynes
+dl,gh,7,Duke Leto Atreides,Gurney Halleck
+dl,lk,7,Duke Leto Atreides,Dr. Liet-Kynes
+gh,pa,6,Gurney Halleck,Paul Atreides
+dl,pa,6,Duke Leto Atreides,Paul Atreides
+pa,gm,6,Paul Atreides,Reverend Mother Gaius Helen Mohiam
+si,na,5,Emperor Shaddam IV,Spacing Guild Navigator
+lj,gm,5,Lady Jessica,Reverend Mother Gaius Helen Mohiam
+si,gm,4,Emperor Shaddam IV,Reverend Mother Gaius Helen Mohiam
+gh,th,3,Gurney Halleck,Thufir Hawat
+vh,pv,3,Baron Vladimir Harkonnen,Piter De Vries
+lk,pa,3,Dr. Liet-Kynes,Paul Atreides
+lj,st,3,Lady Jessica,Stilgar
+ch,pa,3,Chani,Paul Atreides
+aa,si,3,Alia Atreides,Emperor Shaddam IV
+na,gm,2,Spacing Guild Navigator,Reverend Mother Gaius Helen Mohiam
+pa,th,2,Paul Atreides,Thufir Hawat
+di,pa,2,Duncan Idaho,Paul Atreides
+vh,fr,2,Baron Vladimir Harkonnen,Feyd-Rautha Harkonnen
+af,st,2,A Fremen (unidentified),Stilgar
+mo,pa,2,Monk (unidentified),Paul Atreides
+fr,th,2,Feyd-Rautha Harkonnen,Thufir Hawat
+ha,lj,2,Harah,Lady Jessica
+aa,lj,2,Alia Atreides,Lady Jessica
+si,lj,2,Emperor Shaddam IV,Lady Jessica
+fr,pa,2,Feyd-Rautha Harkonnen,Paul Atreides
+si,pa,2,Emperor Shaddam IV,Paul Atreides
+fr,gh,2,Feyd-Rautha Harkonnen,Gurney Halleck
+si,gh,2,Emperor Shaddam IV,Gurney Halleck
+si,fr,2,Emperor Shaddam IV,Feyd-Rautha Harkonnen
+fi,pa,1,Filmbook (voice-over),Paul Atreides
+pa,wy,1,Paul Atreides,Dr. Wellington Yueh
+fi,th,1,Filmbook (voice-over),Thufir Hawat
+fi,gh,1,Filmbook (voice-over),Gurney Halleck
+fi,wy,1,Filmbook (voice-over),Dr. Wellington Yueh
+th,wy,1,Thufir Hawat,Dr. Wellington Yueh
+gh,wy,1,Gurney Halleck,Dr. Wellington Yueh
+do,pv,1,"Doctor (unidentified, Harkonnen)",Piter De Vries
+fr,pv,1,Feyd-Rautha Harkonnen,Piter De Vries
+vh,do,1,Baron Vladimir Harkonnen,"Doctor (unidentified, Harkonnen)"
+do,fr,1,"Doctor (unidentified, Harkonnen)",Feyd-Rautha Harkonnen
+lj,wy,1,Lady Jessica,Dr. Wellington Yueh
+pa,sm,1,Paul Atreides,Shadout Mapes
+dl,th,1,Duke Leto Atreides,Thufir Hawat
+lj,sm,1,Lady Jessica,Shadout Mapes
+lj,ma,1,Lady Jessica,Mapes
+ma,sm,1,Mapes,Shadout Mapes
+dl,di,1,Duke Leto Atreides,Duncan Idaho
+dl,wy,1,Duke Leto Atreides,Dr. Wellington Yueh
+vh,lj,1,Baron Vladimir Harkonnen,Lady Jessica
+vh,in,1,Baron Vladimir Harkonnen,Iakin Nefud
+in,pv,1,Iakin Nefud,Piter De Vries
+vh,wy,1,Baron Vladimir Harkonnen,Dr. Wellington Yueh
+vh,dl,1,Baron Vladimir Harkonnen,Duke Leto Atreides
+dl,pv,1,Duke Leto Atreides,Piter De Vries
+vh,gr,1,Baron Vladimir Harkonnen,Glossu 'Beast' Rabban
+af,lj,1,A Fremen (unidentified),Lady Jessica
+mo,st,1,Monk (unidentified),Stilgar
+or,pa,1,Orato,Paul Atreides
+or,st,1,Orato,Stilgar
+lj,or,1,Lady Jessica,Orato
+ra,st,1,Reverend Mother Ramallo,Stilgar
+gm,st,1,Reverend Mother Gaius Helen Mohiam,Stilgar
+lj,ra,1,Lady Jessica,Reverend Mother Ramallo
+vh,th,1,Baron Vladimir Harkonnen,Thufir Hawat
+ko,pa,1,Korba,Paul Atreides
+af,pa,1,A Fremen (unidentified),Paul Atreides
+af,ko,1,A Fremen (unidentified),Korba
+ko,st,1,Korba,Stilgar
+gh,st,1,Gurney Halleck,Stilgar
+aa,ha,1,Alia Atreides,Harah
+si,ha,1,Emperor Shaddam IV,Harah
+vh,si,1,Baron Vladimir Harkonnen,Emperor Shaddam IV
+aa,vh,1,Alia Atreides,Baron Vladimir Harkonnen
+vh,gm,1,Baron Vladimir Harkonnen,Reverend Mother Gaius Helen Mohiam
+aa,gm,1,Alia Atreides,Reverend Mother Gaius Helen Mohiam
+si,th,1,Emperor Shaddam IV,Thufir Hawat
+fr,gm,1,Feyd-Rautha Harkonnen,Reverend Mother Gaius Helen Mohiam
+gh,gm,1,Gurney Halleck,Reverend Mother Gaius Helen Mohiam
+ch,gm,1,Chani,Reverend Mother Gaius Helen Mohiam
+fr,lj,1,Feyd-Rautha Harkonnen,Lady Jessica
+gh,lj,1,Gurney Halleck,Lady Jessica
+ch,lj,1,Chani,Lady Jessica
+ch,fr,1,Chani,Feyd-Rautha Harkonnen
+ch,si,1,Chani,Emperor Shaddam IV
+ch,gh,1,Chani,Gurney Halleck
